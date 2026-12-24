@@ -9,7 +9,7 @@ const chapters = [
   ['home', '首页'],
   ['about', '经历'],
   ['skills', '技术'],
-  ['work', '作品'],
+  ['work', '项目作品'],
   ['blog', '博客'],
   ['essays', '随笔'],
 ];

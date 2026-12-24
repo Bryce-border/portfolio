@@ -4,7 +4,7 @@ export const profile = {
   email: '1557635468@qq.com',
   github: 'https://github.com/Bryce-border',
   intro: '华南农业大学软件工程在读。做 AI Agent，也写后端。',
-  status: '正在寻找 2027 暑期实习，方向是 AI Agent 与后端开发。',
+  status: '我正在寻找 2027 年暑期实习，方向是 AI Agent 与后端开发。如果你想了解我的项目，或是想找队友一起打比赛，欢迎来聊聊！',
 };
 export const projects = [
   {
