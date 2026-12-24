@@ -1,0 +1,6 @@
+.build/
+.workbuddy/
+assets/resume.pdf
+node_modules/
+.DS_Store
+Thumbs.db
