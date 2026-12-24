@@ -1,97 +1,25 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#b8c6f2">
-  <title>Bryce — AI Agent 与后端开发 · 个人作品集</title>
-  <meta name="description" content="Bryce，华南农业大学软件工程在读。体验大湾区黑客松作品灵语桥、双向手语翻译 SignBridge、COOKer 等项目，阅读我的开发笔记。">
-  <meta property="og:image" content="https://bryce-border.github.io/portfolio/assets/poster/tide.webp">
-  <link rel="icon" href="assets/mark.svg">
-  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/poster/tide.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/components.css">
-  <script defer src="data/content.js"></script>
-  <script defer src="scripts/main.js"></script>
-</head>
-<body>
-  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
-    <symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7q0-2 1.9-1l12 7.3q1.6 1 0 2l-12 7.3q-1.9 1-1.9-1Z"/></symbol>
-    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" d="M8 5v14M16 5v14"/></symbol>
-    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
-    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16q-2 0-2-2V5q0-2 2-2h9q2 0 2 2"/></symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/></symbol>
-  </svg>
-  <a class="skip" href="#work">跳到作品</a>
-  <header class="top" id="topbar">
-    <div class="nav-wrap">
-      <a href="#home" class="brand"><img src="assets/mark.svg" width="41" height="41" alt="">Bryce</a>
-      <nav aria-label="主导航" id="nav">
-        <a href="#home" aria-current="location">首页</a><a href="#work">作品</a><a href="#blog">博客</a><a href="#about">关于我</a>
-      </nav>
-      <div class="actions">
-        <a href="#contact" class="pill solid contact-trigger">联系我 <svg><use href="#ext"/></svg></a>
-        <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="打开导航"><span></span><span></span></button>
-      </div>
-    </div>
-  </header>
-  <main>
-    <section class="hero" id="home" aria-labelledby="title">
-      <div class="scenery" aria-hidden="true">
-        <video class="landscape" muted loop playsinline preload="none" poster="assets/poster/tide.webp"></video>
-      </div>
-      <div class="intro">
-        <p class="status"><i></i>寻找 2027 暑期实习</p>
-        <h1 id="title">Br<span>yce</span><svg class="glint" viewBox="0 0 64 64" aria-hidden="true"><path d="M30 0C33 21 39 27 60 30 39 33 33 39 30 60 27 39 21 33 0 30 21 27 27 21 30 0Z"/></svg></h1>
-        <p class="role">AI Agent 开发者<span>/</span>后端工程师</p>
-        <p class="school">华南农业大学 · 软件工程在读</p>
-        <div class="hero-cta">
-          <a class="pill solid" href="#work">查看作品 <svg class="down"><use href="#arrow"/></svg></a>
-          <button class="pill glass" data-reel><svg><use href="#play"/></svg>播放短片</button>
-        </div>
-      </div>
-      <div class="hero-foot">
-        <a href="#work" class="scroll"><span class="mouse"></span>向下滚动</a>
-        <div class="scene-nav" role="group" aria-label="背景视频控制">
-          <div class="counter" aria-live="polite"><b>01</b><span class="track"><i></i></span>03</div>
-          <button class="circle" data-prev aria-label="上一个场景"><svg class="left"><use href="#arrow"/></svg></button>
-          <button class="circle" data-next aria-label="下一个场景"><svg><use href="#arrow"/></svg></button>
-          <button class="circle" data-toggle aria-label="暂停背景视频"><svg><use href="#pause"/></svg></button>
-        </div>
-      </div>
-    </section>
-    <section id="work" class="wrap section">
-      <div class="section-head"><h2>精选作品</h2><div class="filters" role="group" aria-label="按项目类型筛选"></div></div>
-      <div id="projects"></div>
-      <noscript><p>大湾区黑客松 · <a href="https://le3334515-tech.github.io/lingyu-bridge/">体验灵语桥</a> · <a href="https://gitee.com/leetech666/bridge-of-spiritual-speech">Gitee 项目</a></p><p>开启 JavaScript 可浏览所有案例和短片。</p></noscript>
-    </section>
-    <section id="blog" class="wrap section">
-      <div class="section-head"><h2>开发笔记</h2><p>记录写代码时做过的取舍。</p></div>
-      <div id="notes"></div>
-    </section>
-    <section id="about" class="section wrap">
-      <div class="profile">
-        <div><h2>关于我</h2><p class="years">2024 — 2028</p></div>
-        <div><p class="bio">我是 Bryce，华南农业大学软件工程专业学生。我从 Java 后端写起，现在主要做 AI Agent，尤其关注检索、工具调用和人机协作。</p>
-          <p class="bio">课余时间，我参加黑客松、做开源贡献，也把踩过的坑写成技术文章。在 CSDN 和小红书发布了 60 多篇笔记，累计阅读 4.2 万次。</p>
-          <div id="skills"></div>
-          <h3>比赛与开源</h3><div id="experience"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer id="contact">
-    <div class="wrap">
-      <h2>联系我</h2><p>欢迎聊项目、开源合作或 2027 暑期实习。</p>
-      <div class="contact-links"><a href="mailto:1557635468@qq.com">1557635468@qq.com <svg><use href="#ext"/></svg></a><button class="circle" data-copy aria-label="复制邮箱地址"><svg><use href="#copy"/></svg></button></div>
-      <div class="bottom"><span>© 2026 Bryce</span><a href="https://github.com/Bryce-border" target="_blank" rel="noopener">GitHub <svg><use href="#ext"/></svg></a><a href="#home">返回顶部 <svg class="up"><use href="#arrow"/></svg></a></div>
-    </div>
-  </footer>
-  <dialog aria-labelledby="dialog-title"><button aria-label="关闭" class="circle dismiss"><svg><use href="#close"/></svg></button><div class="dialog-body"></div></dialog>
-  <div class="toast" role="status"></div>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fcf1e5" />
+    <title>Bryce · 个人作品与开发笔记</title>
+    <meta
+      name="description"
+      content="我是 Bryce，华南农业大学软件工程专业学生，做 AI Agent，也写后端。这里有我的比赛、开源贡献、项目和文章。"
+    />
+    <meta property="og:image" content="https://bryce-border.github.io/portfolio/assets/garden/share.jpg" />
+    <link rel="icon" href="data:," />
+    <link rel="preload"  as="image" href="./assets/garden/view0.webp" fetchpriority="high" />
+    <script type="module" crossorigin src="./app/site-BAA-NMDt.js"></script>
+    <link rel="stylesheet" crossorigin href="./app/site-r8BcOZq1.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      >我是 Bryce，华南农业大学软件工程专业学生。请打开 JavaScript 阅读作品，也可以访问
+      <a href="https://github.com/Bryce-border">GitHub</a>。</noscript
+    >
+  </body>
 </html>

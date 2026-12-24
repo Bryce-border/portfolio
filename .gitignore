@@ -4,3 +4,5 @@ assets/resume.pdf
 node_modules/
 .DS_Store
 Thumbs.db
+# Local style studies; only the selected art is published.
+concept/
