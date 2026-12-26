@@ -290,7 +290,12 @@ function Gallery({ show }) {
   );
 }
 function ProjectPrint({ id }) {
-  return id === 'mycoder' ? (
+  return id === 'mclottery' ? (
+    <div className="mcd-print">
+      <img src="assets/poster/mcd-challenge-banner.webp" alt="麦当劳程序员创意开发大赛主视觉" />
+      <strong>McLottery<br />Alchemist</strong>
+    </div>
+  ) : id === 'mycoder' ? (
     <div className="terminal">
       <span>~/mycoder</span>
       <br />$ plan
@@ -440,6 +445,12 @@ function Reader({ item, show, close, autoplay }) {
                     </Link>
                   ))}
                 </div>
+              )}
+              {item.proof && (
+                <figure className="proof">
+                  <img src={'assets/poster/' + item.proof} alt="麦当劳程序员创意开发大赛获奖通知，邮箱授权链接已模糊处理" />
+                  <figcaption>赛事获奖通知，邮箱授权链接已模糊处理。</figcaption>
+                </figure>
               )}
               {(item.story || item.body)?.map((text) => (
                 <p key={text}>{text}</p>

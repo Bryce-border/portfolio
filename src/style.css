@@ -828,6 +828,21 @@ h3 {
   color: var(--accent);
   font-size: 14px;
 }
+.proof {
+  margin: 30px 0 8px;
+}
+.proof img {
+  width: 100%;
+  max-height: 48vh;
+  object-fit: contain;
+  background: #f4f0e8;
+  border: 1px solid #36473b24;
+}
+.proof figcaption {
+  margin-top: 8px;
+  color: var(--ink2);
+  font-size: 13px;
+}
 .exhibit-index {
   border-top: 1px solid var(--rule);
   gap: 10px;

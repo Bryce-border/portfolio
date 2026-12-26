@@ -8,6 +8,26 @@ export const profile = {
 };
 export const projects = [
   {
+    id: 'mclottery',
+    title: 'McLottery Alchemist',
+    subtitle: '麦当劳程序员创意开发大赛 · 麦当劳积分炼金术士',
+    year: '2026',
+    tags: ['Agent', 'WorkBuddy'],
+    cover: 'mcd-challenge-banner.webp',
+    desc: '把积分、抽奖和中奖记录整理成一个可交互的麦当劳 Agent Skill。',
+    story: [
+      '参加麦当劳程序员创意开发大赛，希望把日常积分和抽奖信息变成更容易使用的对话体验。',
+      '围绕积分余额、到期风险、积分商城、抽奖活动和中奖记录组织能力，让用户先看清账户和活动信息，再决定下一步。',
+      'McLottery Alchemist 运行在 WorkBuddy 上，也加入了 MCti 吃堡人格和干饭运势等轻量互动。事实数据依赖工具返回，娱乐内容单独标注，不把互动结果当成中奖承诺。',
+      '项目获得了赛事奖项，并沉淀为可复用的 Agent Skill。',
+    ],
+    links: [
+      ['GitHub 项目', 'https://github.com/Bryce-border/McLottery-Alchemist'],
+      ['赛事仓库', 'https://github.com/M-China/mcd-developer-innovation-challenge'],
+    ],
+    proof: 'mclottery-award.png',
+  },
+  {
     id: 'bayhack',
     title: '灵语桥',
     subtitle: '大湾区黑客松 · 双人沟通应用',
@@ -170,6 +190,12 @@ export const skills = [
   },
 ];
 export const experience = [
+  {
+    year: '2026',
+    title: '麦当劳程序员创意开发大赛',
+    detail: 'McLottery Alchemist · 获奖',
+    project: 'mclottery',
+  },
   { year: '2026', title: '大湾区黑客松', detail: '灵语桥 · 现场展示', project: 'bayhack' },
   {
     year: '2026',
