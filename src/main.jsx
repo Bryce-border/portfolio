@@ -1,6 +1,13 @@
 import React, { useState, useRef, useEffect, useLayoutEffect } from 'react';
 import { createRoot } from 'react-dom/client';
-import { profile, projects, notes, skills, experience, contributions } from '../data/content.js';
+import {
+  profile,
+  projects as allProjects,
+  notes,
+  skills,
+  experience as allExperience,
+  contributions,
+} from '../data/content.js';
 import { essays } from '../data/essays.js';
 import Garden, { useJourney } from './Garden.jsx';
 import './style.css';
@@ -13,7 +20,9 @@ const chapters = [
   ['blog', '博客'],
   ['essays', '随笔'],
 ];
+const projects = allProjects.filter((project) => !project.hidden);
 const find = (id) => projects.find((p) => p.id === id);
+const experience = allExperience.filter((item) => !item.project || find(item.project));
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const path = {
   arrow: 'M3 12h17m-7-7 7 7-7 7',
@@ -185,11 +194,13 @@ function About({ show }) {
   );
 }
 function Related({ list, show }) {
+  const related = list.map(find).filter(Boolean);
+  if (!related.length) return null;
   return (
     <div className="related">
-      {list.map((id) => (
-        <button key={id} className="line-link" onClick={() => show(find(id))}>
-          {find(id).title}
+      {related.map((project) => (
+        <button key={project.id} className="line-link" onClick={() => show(project)}>
+          {project.title}
           <Icon name="arrow" />
         </button>
       ))}
@@ -423,7 +434,7 @@ function Reader({ item, show, close, autoplay }) {
                   onClick={() => setZoom(!zoom)}
                   aria-label={zoom ? '收起照片' : '放大照片'}
                 >
-                  <img src={'assets/poster/' + item.cover} alt="大湾区黑客松现场，三台设备正在展示灵语桥" />
+                  <img src={'assets/poster/' + item.cover} alt={item.coverAlt ?? item.title} />
                   <Icon name="expand" />
                 </button>
               )

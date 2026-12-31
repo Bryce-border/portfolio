@@ -29,11 +29,13 @@ export const projects = [
   },
   {
     id: 'bayhack',
+    hidden: true,
     title: '灵语桥',
     subtitle: '大湾区黑客松 · 双人沟通应用',
     year: '2026',
     tags: ['全栈'],
     cover: 'bayhack.webp',
+    coverAlt: '大湾区黑客松现场，三台设备正在展示灵语桥',
     desc: '一句「都行」，可能藏着两种期待。让两个人各自写下想法，再一起翻牌。',
     story: [
       '约好的晚饭临时改期，一个人以为对方不介意，另一个人却没能说出失落。',
